@@ -1,0 +1,20 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model Animal {
+  id           Int     @id @default(autoincrement())
+  nome         String
+  animalTipo   String
+  racaEspecie  String
+  idade        Int
+  sexo         String
+  descricao    String
+  vacinado     String
+  castrado     String
+}
